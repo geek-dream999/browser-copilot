@@ -1,0 +1,1 @@
+e865e2c3eef8e761a51a5621abc393cdb2bed60c08dee46fc12677293959dc05  browser-copilot-0.6.23-ocr.zip
